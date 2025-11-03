@@ -10,7 +10,7 @@ Aplicación Angular para gestionar series de televisión desarrollada como parte
 - Módulo de series independiente
 
 ## Enlace al Repositorio
-https://github.com/tu-usuario/taller-angular-gestion-series
+https://github.com/jcforero2/Taller-Angular
 
 ## Tecnologías
 - Angular 17
